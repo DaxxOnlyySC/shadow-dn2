@@ -1,5 +1,5 @@
 {
-  "state": "off",
-  "message": "Telah dimatikan oleh pemilik",
+  "state": "on",
+  "message": "",
   "revoked_builds": []
 }
